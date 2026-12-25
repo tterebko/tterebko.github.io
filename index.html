@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="yandex-verification" content="9852dcb6d8b55bb9" />
+<meta name="description" content="Creative coding & interactive web experiments by Taras Terebkov." />
+<title>tterebko — Creative Coding &amp; Projects</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 24px;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: #0b1324; color: #e2e8f0;
+  }
+  @media (prefers-color-scheme: light) {
+    body { background: #f1f5f9; color: #0f172a; }
+    .card { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 12px 32px rgba(15,23,42,.08); }
+    .muted { color: #475569; }
+    .btn-ghost { border-color: #cbd5e1; color: #0f172a; }
+  }
+  main { width: 100%; max-width: 640px; }
+  h1 { margin: 0 0 8px; font-size: 1.5rem; letter-spacing: -0.02em; }
+  .muted { color: #94a3b8; margin: 0 0 24px; font-size: 0.95rem; }
+  .card {
+    background: #111c33; border: 1px solid rgba(148,163,184,.2); border-radius: 16px;
+    overflow: hidden; box-shadow: 0 18px 40px rgba(0,0,0,.35);
+  }
+  .card img { width: 100%; height: auto; display: block; aspect-ratio: 1200 / 630; object-fit: cover; }
+  .body { padding: 20px 22px 22px; }
+  .body h2 { margin: 0 0 6px; font-size: 1.15rem; }
+  .body p { margin: 0 0 16px; line-height: 1.5; font-size: 0.94rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  a.btn {
+    display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 10px;
+    font-size: 0.9rem; font-weight: 600; text-decoration: none;
+  }
+  .btn-primary { background: #0d9488; color: #ffffff; }
+  .btn-primary:hover { background: #0f766e; }
+  .btn-ghost { border: 1px solid rgba(148,163,184,.35); color: #e2e8f0; }
+  .btn-ghost:hover { border-color: #0d9488; }
+</style>
+</head>
+<body>
+<main>
+  <h1>tterebko</h1>
+  <p class="muted">Creative coding &amp; interactive web projects</p>
+  <article class="card">
+    <a href="./winter-greeting-card/">
+      <img src="./winter-greeting-card/data/images/og-preview.jpg" alt="Animated Winter Greeting Card preview" width="1200" height="630" />
+    </a>
+    <div class="body">
+      <h2>Animated Winter Greeting Card</h2>
+      <p class="muted">Interactive two-act HTML5 Canvas greeting card with customizable neon message, synchronized sound, spoiler-free share links, and client-side MP4 export.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./winter-greeting-card/">Open Greeting Card &rarr;</a>
+        <a class="btn btn-ghost" href="https://github.com/tterebko/winter-greeting-card">GitHub Sources</a>
+      </div>
+    </div>
+  </article>
+</main>
+</body>
+</html>
